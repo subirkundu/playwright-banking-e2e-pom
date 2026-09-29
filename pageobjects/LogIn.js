@@ -1,9 +1,9 @@
 class LogIn {
     constructor(page) {
         this.page = page;
-        this.userEmail = page.getByTestId("username-input");
-        this.userPass = page.getByTestId("password-input")
-        this.signIn = page.getByTestId("login-button");
+        this.userEmail = page.getByTestId('login-username-input');
+        this.userPass = page.getByTestId('login-password-input');
+        this.signIn = page.getByTestId('login-submit-btn');
 
     }
 
@@ -13,8 +13,8 @@ class LogIn {
     }
 
     async loginProcess() {
-        await this.userEmail.fill("admin");
-        await this.userPass.fill("admin123");
+        await this.userEmail.fill("standard_user");
+        await this.userPass.fill("bank_sauce");
         await this.signIn.click();
 
     }
