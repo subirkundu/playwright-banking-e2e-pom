@@ -1,9 +1,4 @@
-// @ts-check
 import { defineConfig, devices } from '@playwright/test';
-
-/**
- * @see https://playwright.dev/docs/test-configuration
- */
 export default defineConfig({
   testDir: './tests',
   timeout: 40 * 1000, // Global timeout for each test (40s)
@@ -13,7 +8,7 @@ export default defineConfig({
 
   use: {
     browserName: 'chromium',
-    headless: false, // Recommended for CI or automation
+    headless: false, 
     screenshot: 'only-on-failure',
     trace: 'on-first-retry',
     //...devices ['iPhone 15 Pro Max']
