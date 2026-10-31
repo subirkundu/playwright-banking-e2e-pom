@@ -19,8 +19,6 @@ test('End to End Banking Flow', async ({ page }) => {
     await logInPage.goTo();
     await logInPage.loginProcess();
 
-
-
     //Create Account
     const creteAccountPage = new CreateAccount(page)
     await creteAccountPage.CreateAccountP(accountName, initialBalance, transactionTable);
