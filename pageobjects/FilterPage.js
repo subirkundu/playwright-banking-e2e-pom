@@ -1,5 +1,7 @@
 const {expect} = require ('@playwright/test');
+
 class FilterPage {
+    
     constructor (page)
     {
         this.page = page;
