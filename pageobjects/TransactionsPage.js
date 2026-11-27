@@ -1,5 +1,7 @@
 const { expect } = require('@playwright/test');
+
 class TransactionsPage {
+
     constructor(page,) {
         this.page = page;
         this.dashBoardLink = page.getByTestId("nav-dashboard");
@@ -15,6 +17,7 @@ class TransactionsPage {
     }
 
     async TransactionsMethod(accountName, transAmount, transactionTable) {
+
         await this.dashBoardLink.click();
         await this.newTransactions.click();
         await this.selectTransactionsType.click();
@@ -24,11 +27,8 @@ class TransactionsPage {
         await this.amountFill.fill(transAmount);
         await this.optionalText.fill("Sending for Test Purpose");
         await this.submitButton.click();
-
         await expect(transactionTable.locator('tr').filter({ hasText: accountName })).toBeVisible();
         console.log("Account Name Verified Successfully");
-
-
 
     }
 }
