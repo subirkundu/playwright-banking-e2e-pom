@@ -1,6 +1,7 @@
 const { expect } = require('@playwright/test'); 
 
 class AccountVerify {
+    
     constructor(page) {
         this.page = page;
         this.transLink = page.getByTestId("nav-accounts");
