@@ -1,5 +1,7 @@
 import { defineConfig, devices } from '@playwright/test';
+
 export default defineConfig({
+
   testDir: './tests',
   timeout: 40 * 1000, // Global timeout for each test (40s)
   expect: { timeout: 40 * 1000 }, // Timeout for assertions (40s)
@@ -12,4 +14,5 @@ export default defineConfig({
     //...devices ['iPhone 15 Pro Max']
     viewport: { width: 1920, height: 1080 },
   },
+  
 });
