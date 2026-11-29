@@ -13,7 +13,6 @@ class TransactionsPage {
         this.optionalText = page.getByPlaceholder("Optional description");
         this.submitButton = page.getByRole('button', { name: 'Submit Transaction' });
 
-
     }
 
     async TransactionsMethod(accountName, transAmount, transactionTable) {
