@@ -27,7 +27,6 @@ test('End to End Banking Flow', async ({ page }) => {
     const accountVerifyPage = new AccountVerify(page);
     await accountVerifyPage.verifyAccount(accountName);
 
-
     //Transactions
     const transactionsPage = new TransactionsPage(page);
     await transactionsPage.TransactionsMethod(accountName, transAmount, transactionTable);
@@ -36,7 +35,5 @@ test('End to End Banking Flow', async ({ page }) => {
     //Filter
     const FilterPageL = new FilterPage(page);
     await FilterPageL.FilterMethod(accountName, fromDate, transactionTable, toDates);
-    
-
 
 });
