@@ -3,6 +3,7 @@ const { expect } = require('@playwright/test');
 class CreateAccount {
     
     constructor(page) {
+        
         this.page = page;
         this.addAccount = page.locator("#add-account-link")
         this.nameAccount = page.getByPlaceholder("e.g., My Savings Account");

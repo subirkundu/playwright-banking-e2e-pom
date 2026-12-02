@@ -14,6 +14,7 @@ class FilterPage {
     }
 
     async FilterMethod (accountName,fromDate,transactionTable,toDates)
+    
     {
         await this.selectFilter.click();
         await this.page.getByRole('option', { name: accountName }).click();
