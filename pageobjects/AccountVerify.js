@@ -21,7 +21,6 @@ class AccountVerify {
         console.log("Account Number:", accountNumberText);
         await this.dashLink.click();
 
-        
         await expect(this.page.locator("#accounts-overview").filter({ hasText: accountName }).filter({ hasText: accountNumberText })).toBeVisible();
         console.log("Both have verified Successfully");
     }
