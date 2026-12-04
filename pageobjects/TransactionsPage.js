@@ -3,6 +3,7 @@ const { expect } = require('@playwright/test');
 class TransactionsPage {
 
     constructor(page,) {
+        
         this.page = page;
         this.dashBoardLink = page.getByTestId("nav-dashboard");
         this.newTransactions = page.locator("#new-transaction-link");
